@@ -13,5 +13,9 @@
 SELECT * FROM c
 ORDER BY c._ts DESC
 ```
+#### Join
+
+![](https://i.imgur.com/NqTeBPz.png)
+
 ### Update Examples
 ### Delete Examples
