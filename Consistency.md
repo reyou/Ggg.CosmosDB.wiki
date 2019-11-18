@@ -12,3 +12,9 @@ Updates that are returned contain some prefix of all the updates, with no gaps.C
 
 ### Eventual 
 There's no ordering guarantee for reads. In the absence of any further writes, the replicas eventually converge.
+
+## Consistency levels explained through baseball
+While the game is in progress, **different read guarantees might result in clients reading different scores**. The following table lists the complete set of scores that might be returned by reading the visitors' and home scores with each of the five consistency guarantees. The visitors' score is listed first. Different possible return values are separated by commas.
+
+![](https://i.imgur.com/NPYA6lL.png)
+![](https://i.imgur.com/lYstiYw.png)
